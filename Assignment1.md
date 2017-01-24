@@ -11,3 +11,15 @@ This application gives the flexibility for the user to add friends either by usi
 
 Chat Application is created using Creately whose link is provided below.
 https://creately.com/diagram/iy9est2c/gh74jv2aW6oSWiaTsXkaLoeBACI%3D
+
+# Create a board, 3 iterations, at least 5 tasks and show the Analytics Graph.
+A new repository of Assignment1 is created with 2 folders in it namely, SourceCode and Documentation containing the screenshots for the analytical graphs. The Board is created with 3 milestones each concerning the given tasks for the
+Assignment1.
+# Milestone1:
+The task is to create UML diagram for Chat Application. 
+
+# Milestone2:
+The task is to create milestones and issues in GitHub.
+
+# Milestone3:
+The task is to add folders into GitHUb and give the detailed report in the Wiki Page. The issued faced while adding the images to Wiki page and during edits.
