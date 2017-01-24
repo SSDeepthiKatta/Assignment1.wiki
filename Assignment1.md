@@ -6,12 +6,7 @@ Submission on Wednesday (1/25/17)
 Online Chat Application is creating a User Platform where the user can chat with group of friends or to individuals through private chats. The application allows the user to Sign Up by giving entering required details. once registered the user can access the account by giving username and Password. 
 
 This application gives the flexibility for the user to add friends either by using Email or Phone number. The app syncs the contacts, so that adding friends would be easier to groups as well. Some details like the Background Color, Notifications, sounds can be edited using the Settings Option. This provided the main objective to share files, images and videos with either group chats or individual chats.
-
 ![](https://github.com/SSDeepthiKatta/Assignment1/blob/master/Documentation/Images/Chat%20App.png)
-
-Chat Application is created using Creately whose link is provided below.
-https://creately.com/app/?tempID=h165rwt81#
-
 # Create a board, 3 iterations, at least 5 tasks and show the Analytics Graph.
 A new repository of Assignment1 is created with 2 folders in it namely, SourceCode and Documentation containing the screenshots for the analytical graphs. The Board is created with 3 milestones each concerning the given tasks for the
 Assignment1.
