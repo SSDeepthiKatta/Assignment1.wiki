@@ -26,6 +26,6 @@ The task is to create milestones and issues in GitHub.
 
 ![](https://github.com/SSDeepthiKatta/Assignment1/blob/master/Documentation/Images/Milestone2.bmp)
 # Milestone3:
-The task is to add folders into GitHUb and give the detailed report in the Wiki Page. The issued faced while adding the images to Wiki page and during edits.
+The task is to add folders into GitHub and give a detailed report in the Wiki Page.
 
 ![](https://github.com/SSDeepthiKatta/Assignment1/blob/master/Documentation/Images/Milestone3.bmp)
