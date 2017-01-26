@@ -9,7 +9,7 @@ This application gives the flexibility for the user to add friends either by usi
 ![](https://github.com/SSDeepthiKatta/Assignment1/blob/master/Documentation/Images/Chat%20App.png)
 # Create a board, 3 iterations, at least 5 tasks and show the Analytics Graph.
 A new repository of Assignment1 is created with 2 folders in it namely, SourceCode and Documentation. The Documentation contains the images sub folder where the screenshots for the analytical graphs are stored.
-
+![](https://github.com/SSDeepthiKatta/Assignment1/blob/master/Documentation/Images/Repository.bmp)
 The Board is created with 3 milestones and 6 issues concerning the given tasks for Assignment1.
 
 The analytical graphs are shown below for the each milestone created.
