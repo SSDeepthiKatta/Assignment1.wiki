@@ -8,8 +8,11 @@ Online Chat Application is creating a User Platform where the user can chat with
 This application gives the flexibility for the user to add friends either by using Email or Phone number. The app syncs the contacts, so that adding friends would be easier to groups as well. Some details like the Background Color, Notifications, sounds can be edited using the Settings Option. This provided the main objective to share files, images and videos with either group chats or individual chats.
 ![](https://github.com/SSDeepthiKatta/Assignment1/blob/master/Documentation/Images/Chat%20App.png)
 # Create a board, 3 iterations, at least 5 tasks and show the Analytics Graph.
-A new repository of Assignment1 is created with 2 folders in it namely, SourceCode and Documentation containing the screenshots for the analytical graphs. The Board is created with 3 milestones each concerning the given tasks for the
-Assignment1.
+A new repository of Assignment1 is created with 2 folders in it namely, SourceCode and Documentation. The Documentation contains the images sub folder where the screenshots for the analytical graphs are stored.
+
+The Board is created with 3 milestones and 6 issues concerning the given tasks for Assignment1.
+
+The analytical graphs are shown below for the each milestone created.
 # Milestone1:
 The task is to create UML diagram for Chat Application. 
 
